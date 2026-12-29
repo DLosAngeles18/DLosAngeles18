@@ -90,6 +90,6 @@ Projects focused on solving real-world data challenges.
 ## Connect With Me
 
 - GitHub: [@DLosAngeles18](https://github.com/DLosAngeles18)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/franklyn-brea-73a194278/)
 
 📍 Dominican Republic
